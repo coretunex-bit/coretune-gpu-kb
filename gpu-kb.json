@@ -11,6 +11,46 @@
       "text": "A AMD lista esta placa como alimentada só pelo slot PCIe, sem conector de energia extra: pouca folga para subir energia. Teto Seguro é política do CoreTune, não medição.",
       "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6400.html",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "nvidia-gt-1030",
+      "vendor": "nvidia",
+      "model": "gt 1030",
+      "advice": "low-gain",
+      "maxLevel": "safe",
+      "text": "A NVIDIA lista esta placa sem conector de energia extra e com potência de placa muito baixa no projeto de referência: pouca folga para subir energia. Teto Seguro é política do CoreTune, não medição.",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/gt-1030/specifications/",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-3050",
+      "vendor": "nvidia",
+      "model": "rtx 3050",
+      "advice": "low-gain",
+      "maxLevel": "safe",
+      "text": "A NVIDIA lista duas versões: a de 6 GB sem conector de energia extra e a de 8 GB com conector. Como o CoreTune não separa as duas pelo nome, vale o teto da mais restrita. Teto Seguro é política do CoreTune, não medição.",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "checked": "2026-12"
+    },
+    {
+      "id": "intel-arc-a310",
+      "vendor": "intel",
+      "model": "arc a310",
+      "advice": "low-gain",
+      "maxLevel": "safe",
+      "text": "A Intel informa, na ficha técnica, que esta placa não exige conector de energia extra: pouca folga para subir energia. Teto Seguro é política do CoreTune, não medição.",
+      "source": "https://cdrdv2-public.intel.com/790111/Datasheet-Intel-Arc-A380-and-A310-Graphics.pdf",
+      "checked": "2026-12"
+    },
+    {
+      "id": "intel-arc-a380",
+      "vendor": "intel",
+      "model": "arc a380",
+      "advice": "low-gain",
+      "maxLevel": "safe",
+      "text": "A Intel informa, na ficha técnica, que esta placa não exige conector de energia extra: pouca folga para subir energia. Teto Seguro é política do CoreTune, não medição.",
+      "source": "https://cdrdv2-public.intel.com/790111/Datasheet-Intel-Arc-A380-and-A310-Graphics.pdf",
+      "checked": "2026-12"
     }
   ]
 }
