@@ -3,6 +3,66 @@
   "updated": "2026-12-04",
   "entries": [
     {
+      "id": "amd-rx-5500-xt",
+      "vendor": "amd",
+      "model": "rx 5500 xt",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho relevante com overclock numa placa de parceiro, sem relatar travamento; a memória parou no limite da faixa do Wattman. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/msi-radeon-rx-5500-xt-gaming-x-8-gb/33.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-5600-xt",
+      "vendor": "amd",
+      "model": "rx 5600 xt",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho pequeno com overclock; clock e memória encostaram nos limites dos controles do Wattman. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/asus-radeon-rx-5600-xt-tuf-evo/34.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-5700",
+      "vendor": "amd",
+      "model": "rx 5700",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho pequeno com overclock; subir a memória um pouco acima do limite causou cintilação e travamento. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/amd-radeon-rx-5700/33.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-5700-xt",
+      "vendor": "amd",
+      "model": "rx 5700 xt",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp, na análise da placa de referência, precisou desligar boa parte do gerenciamento de clock e energia, mediu ganho pequeno e relatou erros de driver na época do lançamento.",
+      "source": "https://techpowerup.com/review/amd-radeon-rx-5700-xt/35.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-580",
+      "vendor": "amd",
+      "model": "rx 580",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho pequeno com overclock numa RX 580 de parceiro, e avisa que cada amostra overclocka de um jeito. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/sapphire-rx-580-nitro-plus/33.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-590",
+      "vendor": "amd",
+      "model": "rx 590",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho relevante com overclock, vindo quase todo da memória, e avisa que cada amostra overclocka de um jeito. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/xfx-radeon-rx-590-fatboy/35.html",
+      "checked": "2026-12"
+    },
+    {
       "id": "amd-rx-6400",
       "vendor": "amd",
       "model": "rx 6400",
@@ -13,23 +73,173 @@
       "checked": "2026-12-04"
     },
     {
-      "id": "nvidia-gt-1030",
-      "vendor": "nvidia",
-      "model": "gt 1030",
+      "id": "amd-rx-6500-xt",
+      "vendor": "amd",
+      "model": "rx 6500 xt",
       "advice": "low-gain",
-      "maxLevel": "safe",
-      "text": "A NVIDIA lista esta placa sem conector de energia extra e com potência de placa muito baixa no projeto de referência: pouca folga para subir energia. Teto Seguro é política do CoreTune, não medição.",
-      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/gt-1030/specifications/",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho pequeno com overclock; os controles do driver terminam cedo demais para render mais. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/asus-radeon-rx-6500-xt-tuf-gaming/38.html",
       "checked": "2026-12"
     },
     {
-      "id": "nvidia-rtx-3050",
-      "vendor": "nvidia",
-      "model": "rtx 3050",
+      "id": "amd-rx-6600-xt",
+      "vendor": "amd",
+      "model": "rx 6600 xt",
       "advice": "low-gain",
-      "maxLevel": "safe",
-      "text": "A NVIDIA lista duas versões: a de 6 GB sem conector de energia extra e a de 8 GB com conector. Como o CoreTune não separa as duas pelo nome, vale o teto da mais restrita. Teto Seguro é política do CoreTune, não medição.",
-      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho pequeno com overclock e avisa que sem subir o limite de energia não há ganho, ou o desempenho até cai. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/msi-radeon-rx-6600-xt-gaming-x/36.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-6650-xt",
+      "vendor": "amd",
+      "model": "rx 6650 xt",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho relevante com overclock de clock e memória numa placa de parceiro, sem relatar travamento. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/msi-radeon-rx-6650-xt-gaming-x/37.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-6700-xt",
+      "vendor": "amd",
+      "model": "rx 6700 xt",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho muito pequeno com overclock na placa de referência; sem aumento de energia o ganho some. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/amd-radeon-rx-6700-xt/37.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-6750-xt",
+      "vendor": "amd",
+      "model": "rx 6750 xt",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho muito pequeno com overclock; o que sobra é levar os controles ao máximo, e a placa ficou estável assim. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/msi-radeon-rx-6750-xt-gaming-x-trio/37.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-6800",
+      "vendor": "amd",
+      "model": "rx 6800",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho relevante com overclock na placa de referência, e esta placa não depende de subir o limite de energia para render, ao contrário da versão XT. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/amd-radeon-rx-6800/40.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-6800-xt",
+      "vendor": "amd",
+      "model": "rx 6800 xt",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho relevante em placa de parceiro com limite de energia generoso; na referência o limite de energia travava o ganho. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/powercolor-radeon-rx-6800-xt-red-devil/39.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-6900-xt",
+      "vendor": "amd",
+      "model": "rx 6900 xt",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp mediu ganho pequeno com overclock; só funciona bem depois de subir o limite de energia. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/amd-radeon-rx-6900-xt/40.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-6950-xt",
+      "vendor": "amd",
+      "model": "rx 6950 xt",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp só viu ganho de overclock depois de subir o limite de energia ao máximo; memória no limite pode até reduzir o desempenho. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/amd-radeon-rx-6950-xt-reference-design/37.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-7600",
+      "vendor": "amd",
+      "model": "rx 7600",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A análise encontrou travas baixas nos controles de energia e de frequência da placa, o que limita o clock. O ganho medido foi modesto. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/amd-radeon-rx-7600/40.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-7600-xt",
+      "vendor": "amd",
+      "model": "rx 7600 xt",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho relevante de desempenho com overclock manual e não relatou instabilidade. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://hothardware.com/reviews/amd-radeon-rx-7600-xt-review-with-powercolor-and-xfx?page=5",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-7700-xt",
+      "vendor": "amd",
+      "model": "rx 7700 xt",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho grande de desempenho real com overclock manual e não relatou instabilidade. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/asus-radeon-rx-7700-xt-tuf/41.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-7800-xt",
+      "vendor": "amd",
+      "model": "rx 7800 xt",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho grande de desempenho real com overclock manual e não relatou instabilidade. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/sapphire-radeon-rx-7800-xt-nitro/41.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-7900-gre",
+      "vendor": "amd",
+      "model": "rx 7900 gre",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho grande de desempenho real com overclock manual. O teto de memória do lançamento foi tratado pela AMD como falha e liberado depois por driver. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/asus-radeon-rx-7900-gre-tuf/42.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-7900-xt",
+      "vendor": "amd",
+      "model": "rx 7900 xt",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho pequeno a moderado: mexer só no clock não ajuda e o melhor resultado veio de energia no máximo com undervolt. Sem undervolt o ponto quente fica muito alto. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/amd-radeon-rx-7900-xt/39.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-9070",
+      "vendor": "amd",
+      "model": "rx 9070",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho de desempenho acima do típico com overclock, sem relatar instabilidade nem travas nos controles. A placa foi descrita como um pouco limitada em energia. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/asus-radeon-rx-9070-tuf-oc/44.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "amd-rx-vega-56",
+      "vendor": "amd",
+      "model": "rx vega 56",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A Tom's Hardware mediu ganho pequeno de desempenho com overclock, com consumo e temperatura bem maiores.",
+      "source": "https://www.tomshardware.com/reviews/radeon-rx-vega-56,5202-22.html",
       "checked": "2026-12"
     },
     {
@@ -50,6 +260,386 @@
       "maxLevel": "safe",
       "text": "A Intel informa, na ficha técnica, que esta placa não exige conector de energia extra: pouca folga para subir energia. Teto Seguro é política do CoreTune, não medição.",
       "source": "https://cdrdv2-public.intel.com/790111/Datasheet-Intel-Arc-A380-and-A310-Graphics.pdf",
+      "checked": "2026-12"
+    },
+    {
+      "id": "intel-arc-a580",
+      "vendor": "intel",
+      "model": "arc a580",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp, testando uma Arc A580 de parceira, relatou que o overclock da GPU funcionou bem e deu ganho real de desempenho, sem citar instabilidade. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/sparkle-arc-a580-orc/41.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "intel-arc-a770",
+      "vendor": "intel",
+      "model": "arc a770",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp rodou esta placa estável com overclock da GPU, mas o ganho de desempenho foi pequeno. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/intel-arc-a770/41.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "intel-arc-b570",
+      "vendor": "intel",
+      "model": "arc b570",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "O TechPowerUp, testando uma Arc B570 de parceira, mediu ganho real de desempenho com overclock e não citou instabilidade. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/sparkle-b570-guardian/41.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-gt-1030",
+      "vendor": "nvidia",
+      "model": "gt 1030",
+      "advice": "low-gain",
+      "maxLevel": "safe",
+      "text": "A NVIDIA lista esta placa sem conector de energia extra e com potência de placa muito baixa no projeto de referência: pouca folga para subir energia. Teto Seguro é política do CoreTune, não medição.",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/gt-1030/specifications/",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-gtx-1070",
+      "vendor": "nvidia",
+      "model": "gtx 1070",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (modelo MSI Gaming X) mediu ganho real de desempenho com overclock manual da GPU e da memória, sem relatar problema. Cada unidade varia. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/msi-gtx-1070-gaming-x/27.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-gtx-1070-ti",
+      "vendor": "nvidia",
+      "model": "gtx 1070 ti",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (modelo MSI Gaming) mediu ganho real de desempenho com overclock manual, sem relatar problema. Cada unidade varia. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/msi-gtx-1070-ti-gaming/34.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-gtx-1080",
+      "vendor": "nvidia",
+      "model": "gtx 1080",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (modelo Zotac AMP) mediu ganho real de desempenho com overclock manual da GPU e da memória, sem relatar problema. Cada unidade varia. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/zotac-geforce-gtx-1080-amp/26.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-gtx-1080-ti",
+      "vendor": "nvidia",
+      "model": "gtx 1080 ti",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (Founders Edition) mediu ganho real de desempenho com overclock manual. A placa já bate no limite de energia no padrão, e subir esse limite rendeu um pouco mais. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/nvidia-geforce-gtx-1080-ti/33.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-gtx-1630",
+      "vendor": "nvidia",
+      "model": "gtx 1630",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (modelo Gainward Ghost) mediu ganho relevante com overclock manual, mas a memória travou ao passar de um certo ponto, então o ganho de memória tem teto estável. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/gainward-geforce-gtx-1630-ghost/37.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-gtx-1650-super",
+      "vendor": "nvidia",
+      "model": "gtx 1650 super",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (modelo ASUS Strix OC) mediu ganho real de desempenho com overclock manual da GPU e da memória, sem relatar problema. Cada unidade varia. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/asus-geforce-gtx-1650-super-strix-oc/33.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-gtx-1660",
+      "vendor": "nvidia",
+      "model": "gtx 1660",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (modelo EVGA XC Ultra) mediu ganho grande com overclock manual, mas a memória travou ao passar de um certo ponto, e o texto sugere que esse limite é artificial. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/evga-gtx-1660-xc-ultra/33.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-gtx-1660-super",
+      "vendor": "nvidia",
+      "model": "gtx 1660 super",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (modelo Zotac AMP) mediu ganho pequeno de desempenho com overclock manual, com o clock da GPU subindo pouco. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/zotac-geforce-gtx-1660-super-amp/35.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-2060-super",
+      "vendor": "nvidia",
+      "model": "rtx 2060 super",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp mediu overclock grande de GPU e memória sem mexer na tensão. A placa vive no limite de energia, o que complica o ajuste fino. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/nvidia-geforce-rtx-2060-super/34.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-2070",
+      "vendor": "nvidia",
+      "model": "rtx 2070",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (Founders Edition) mediu ganho decente com overclock manual, abaixo das Turing maiores. A placa vive no limite de energia, o que complica o ajuste. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/nvidia-geforce-rtx-2070-founders-edition/38.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-2070-super",
+      "vendor": "nvidia",
+      "model": "rtx 2070 super",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (Founders Edition) mediu ganho real de desempenho com overclock manual. A placa vive no limite de energia, o que complica o ajuste. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/nvida-geforce-rtx-2070-super/34.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-2080",
+      "vendor": "nvidia",
+      "model": "rtx 2080",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (Founders Edition) mediu ganho decente com overclock manual. A placa vive no limite de energia; subir esse limite não resolveu a trava, mas rendeu um pouco mais. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/nvidia-geforce-rtx-2080-founders-edition/38.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-2080-super",
+      "vendor": "nvidia",
+      "model": "rtx 2080 super",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (Founders Edition) mediu ganho real de desempenho com overclock manual, e a memória rápida subiu bem. O limite de energia ainda complica o ajuste fino. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/nvidia-geforce-rtx-2080-super-founders-edition/34.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-2080-ti",
+      "vendor": "nvidia",
+      "model": "rtx 2080 ti",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise do TechPowerUp (Founders Edition) mediu ganho real com overclock manual. O limite de energia é a principal trava; subir esse limite não a resolveu, mas rendeu um pouco mais. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/nvidia-geforce-rtx-2080-ti-founders-edition/38.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-3050",
+      "vendor": "nvidia",
+      "model": "rtx 3050",
+      "advice": "low-gain",
+      "maxLevel": "safe",
+      "text": "A NVIDIA lista duas versões: a de 6 GB sem conector de energia extra e a de 8 GB com conector. Como o CoreTune não separa as duas pelo nome, vale o teto da mais restrita. Teto Seguro é política do CoreTune, não medição.",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-3060-ti",
+      "vendor": "nvidia",
+      "model": "rtx 3060 ti",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho pequeno de desempenho em jogos com overclock e viu a memória gerar artefatos quando puxada demais, então o resultado depende de ajuste cuidadoso.",
+      "source": "https://www.thefpsreview.com/2020/12/14/nvidia-geforce-rtx-3060-ti-fe-overclocking/",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-3070",
+      "vendor": "nvidia",
+      "model": "rtx 3070",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho pequeno com overclock, apontou o limite de energia como o fator que mais limitou e se disse decepcionada com a margem de ajuste.",
+      "source": "https://www.thefpsreview.com/2020/11/04/nvidia-geforce-rtx-3070-fe-overclocking/6",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-3080",
+      "vendor": "nvidia",
+      "model": "rtx 3080",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A análise achou pouca margem no núcleo da GPU e ganho geral pequeno, com a placa quase sempre no limite de energia. A memória aceitou bem mais overclock.",
+      "source": "https://techpowerup.com/review/nvidia-geforce-rtx-3080-founders-edition/40.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-3080-ti",
+      "vendor": "nvidia",
+      "model": "rtx 3080 ti",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho relevante em jogos, sem relatar instabilidade, e orientou focar no núcleo: a memória GDDR6X esquenta e consome energia que faria falta ao núcleo.",
+      "source": "https://www.thefpsreview.com/2021/06/24/overclocking-nvidia-geforce-rtx-3080-ti-founders-edition/6",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-3090",
+      "vendor": "nvidia",
+      "model": "rtx 3090",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A análise mediu ganho pequeno de desempenho real em jogos com overclock, e o limite de energia ajustável varia bastante entre as versões da placa.",
+      "source": "https://techpowerup.com/review/asus-geforce-rtx-3090-strix-oc/38.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-3090-ti",
+      "vendor": "nvidia",
+      "model": "rtx 3090 ti",
+      "advice": "not-recommended",
+      "maxLevel": "safe",
+      "text": "Na versão Founders Edition a análise informa que o limite de energia não pode ser aumentado: sem folga. Outras versões podem diferir, vale o teto da mais restrita. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/nvidia-geforce-rtx-3090-ti-founders-edition/40.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-4060",
+      "vendor": "nvidia",
+      "model": "rtx 4060",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A Tom's Hardware mediu ganho relevante de desempenho com overclock manual nesta placa, estável nos testes, sem como subir a tensão. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://www.tomshardware.com/reviews/nvidia-geforce-rtx-4060-review-asus-dual/4",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-4060-ti",
+      "vendor": "nvidia",
+      "model": "rtx 4060 ti",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A Tom's Hardware mediu ganho moderado de desempenho com overclock manual, sem problema no conjunto de jogos, sem como subir a tensão. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://www.tomshardware.com/reviews/nvidia-geforce-rtx-4060-ti-review/3",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-4070",
+      "vendor": "nvidia",
+      "model": "rtx 4070",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A TheFPSReview mediu ganho moderado com overclock manual; acima do ponto estável a placa travou em alguns jogos, principalmente com ray tracing. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://www.thefpsreview.com/2023/04/19/overclocking-nvidia-geforce-rtx-4070-founders-edition/5",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-4070-ti",
+      "vendor": "nvidia",
+      "model": "rtx 4070 ti",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A TechPowerUp mediu ganho moderado de desempenho com overclock em carga real nesta placa. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/pny-geforce-rtx-4070-ti-oc/41.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-4070-ti-super",
+      "vendor": "nvidia",
+      "model": "rtx 4070 ti super",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A KitGuru mediu ganho pequeno com overclock manual, descrito como sem grande efeito, e o modelo testado tinha o limite de energia travado pelo fabricante. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://kitguru.net/components/graphic-cards/dominic-moass/nvidia-rtx-4070-ti-super-review-ft-msi/41",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-4080",
+      "vendor": "nvidia",
+      "model": "rtx 4080",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A TheFPSReview mediu ganho pequeno com overclock manual em 4K e concluiu que não compensa o risco de instabilidade, o consumo e o esforço. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://www.thefpsreview.com/2023/01/18/overclocking-nvidia-geforce-rtx-4080-founders-edition/5",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-4080-super",
+      "vendor": "nvidia",
+      "model": "rtx 4080 super",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A TheFPSReview mediu ganho moderado com overclock manual, sem subir a tensão e com pouco aumento de consumo. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://www.thefpsreview.com/2024/03/30/overclocking-nvidia-geforce-rtx-4080-super-founders-edition/6",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-5050",
+      "vendor": "nvidia",
+      "model": "rtx 5050",
+      "advice": "not-recommended",
+      "maxLevel": "safe",
+      "text": "A HotHardware relatou limite de energia e tensão travados no modelo testado, com ganho de poucos pontos percentuais; a TheFPSReview viu o mesmo em outro modelo. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://hothardware.com/reviews/msi-geforce-rtx-5050-review?page=5",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-5060",
+      "vendor": "nvidia",
+      "model": "rtx 5060",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A HotHardware mediu ganho moderado de desempenho com overclock manual, sem relato de travamento nem de artefatos no clock final. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://hothardware.com/reviews/nvidia-geforce-rtx-5060-blackwell-gpu-preview?page=5",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-5060-ti",
+      "vendor": "nvidia",
+      "model": "rtx 5060 ti",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A TechPowerUp mediu ganho grande com overclock manual nesta placa, com boa margem de energia; a memória tem teto imposto pelo driver. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/asus-geforce-rtx-5060-ti-tuf-16-gb/45.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-5070",
+      "vendor": "nvidia",
+      "model": "rtx 5070",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A TechPowerUp mediu ganho muito acima do comum com overclock manual nesta placa; a memória tem teto imposto pelo driver. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://techpowerup.com/review/nvidia-geforce-rtx-5070-founders-edition/46.html",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-5070-ti",
+      "vendor": "nvidia",
+      "model": "rtx 5070 ti",
+      "advice": "recommended",
+      "maxLevel": "moderate",
+      "text": "A TheFPSReview mediu ganho moderado com overclock manual e boa margem de energia; subir a tensão foi descartado por preocupação com estabilidade. Teto de nível é política do CoreTune, não medição.",
+      "source": "https://www.thefpsreview.com/2025/10/29/overclocking-nvidia-geforce-rtx-5070-ti/6",
+      "checked": "2026-12"
+    },
+    {
+      "id": "nvidia-rtx-5090",
+      "vendor": "nvidia",
+      "model": "rtx 5090",
+      "advice": "low-gain",
+      "maxLevel": "moderate",
+      "text": "A TheFPSReview só conseguiu subir o limite de energia até o máximo que o cabo permite e mediu ganho pequeno, que não compensa consumo, calor e ruído.",
+      "source": "https://www.thefpsreview.com/2025/01/28/overclocking-nvidia-geforce-rtx-5090-founders-edition/6",
       "checked": "2026-12"
     }
   ]
